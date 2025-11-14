@@ -22,4 +22,5 @@ int main() {
     printf("Chuoi sau khi xoa ky tu '%c': %s\n", ch, result);
 
     return 0;
+    //test
 }
